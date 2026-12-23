@@ -1,0 +1,27 @@
+Use the following:
+streamlit
+pandas
+pymongo
+plotly
+
+
+
+
+Install dependencies
+From PowerShell:
+cd C:\Users\wala1\IdeaProjects\WikipediaEditingMonitor\dashboard
+
+.\venv\Scripts\Activate.ps1
+
+python -m pip install -r requirements.txt
+
+
+Verify installation
+python -m pip list
+
+
+Run the dashboard
+streamlit run app.py
+
+
+Note: These are the direct dependencies used by the dashboard code you shared. For reproducible deployment, you can later pin the exact installed package versions.
